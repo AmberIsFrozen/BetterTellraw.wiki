@@ -16,7 +16,7 @@ Send tellraw to players targeted with entity selector: `/btellraw send entity @a
 Send tellraw to player between 2 positions: `/btellraw send pos x1 y1 z1 x2 y2 z2 <Raw JSON Text/Full ID/String> <Placeholders>`  
 **Note: Using non-ASCII character or Spaces in ID requires you to put a quote around it "like this"**
 
-## Placeholders
+## String formatting
 You may use Java Formatting Syntax in your tellraws.  
 The syntax for the **Placeholders** argument is `"placeholder1,placeholder2,placeholder3..."`
 
