@@ -2,10 +2,14 @@
 `/btellraw` - Root Command. (Permission: `btw`)  
 `/btellraw reload` - Reload all tellraws. (Permission: `btw.reload`)  
 `/btellraw send` - Send a tellraw. (Permission: `btw.send`)  
+`/btellraw modify` - Modify a tellraw content. (Permission: `btw.modify`)  
 `/btellraw add` - Add a tellraw. (Permission: `btw.add`)  
 
 ## Adding a tellraw
 `/btellraw add <filename> <Normal ID> <Raw JSON Text/String>`  
+
+## Modifying a tellraw
+`/btellraw modify <Full ID> <Raw JSON Text/String>`  
 
 ## Sending a tellraw
 Send tellraw to player targeted with selector: `/btellraw send entity @a <Raw JSON Text/Full ID/String> <Placeholders>`  
@@ -14,7 +18,7 @@ Send tellraw to player between 2 positions: `/btellraw send pos x1 y1 z1 x2 y2 z
 
 ## Placeholders
 You may use Java Formatting Syntax in your tellraws.  
-The syntax for the **Placeholders** argument is "placeholder1,placeholder2,placeholder3..."
+The syntax for the **Placeholders** argument is `"placeholder1,placeholder2,placeholder3..."`
 
 ## Examples
 **1. Send tellraw ID <u>example.example1</u> to a random player**  
