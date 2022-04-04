@@ -1,5 +1,5 @@
 # Commands
-`/btellraw` - Root Command. (Permission: `btw`)  
+`/btellraw` - Root Command. (Permission: `btw.main`)  
 `/btellraw reload` - Reload all tellraws. (Permission: `btw.reload`)  
 `/btellraw send` - Send a tellraw. (Permission: `btw.send`)  
 `/btellraw modify` - Modify a tellraw content. (Permission: `btw.modify`)  
