@@ -5,6 +5,9 @@ These tellraw will be referenced by an ID, and can be changed with either comman
 This way, you can update all the place where this tellraw is used, without having to visit each command block and update them one by one.
 ![image](https://user-images.githubusercontent.com/28094366/175874502-43590085-1b57-426d-9bde-6cb85fdedbfe.png)
 
+**Note: This is only for advanced users who want to make their tellraw manageable & organized.**
+
+**If you're just a casual player that only wants other benefits, you can skip this page.**
 ## File Structure
 All the premade tellraws are located in `<Server root directory>/config/btellraw/tellraw`.
 Each file represents something similiar to a [Namespace](https://minecraft.fandom.com/wiki/Resource_location#Namespaces).
