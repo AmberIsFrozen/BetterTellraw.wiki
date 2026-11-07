@@ -1,11 +1,14 @@
 # Commands
-`/btellraw` - Root Command. (Permission: `btw.main`)  
-`/btellraw about` - Simple description for this mod. (Permission: `btw.about`)  
-`/btellraw list (page)` - View loaded tellraws. (Permission: `btw.list`)  
-`/btellraw reload` - Reload all tellraws. (Permission: `btw.reload`)  
-`/btellraw send` - Send a tellraw. (Permission: `btw.send`)  
-`/btellraw modify` - Modify a tellraw content. (Permission: `btw.modify`)  
-`/btellraw add` - Add a tellraw. (Permission: `btw.add`)  
+Note on permission:
+- If you are using Minecraft 26.2 or below, use `btw.` in place of `btellraw`. (e.g. `btellraw:main` -> `btw.main`)
+
+`/btellraw` - Root Command. (Permission: `btellraw:main`)  
+`/btellraw about` - Simple description for this mod. (Permission: `btellraw:about`)  
+`/btellraw list (page)` - View loaded tellraws. (Permission: `btellraw:list`)  
+`/btellraw reload` - Reload all tellraws. (Permission: `btellraw:reload`)  
+`/btellraw send` - Send a tellraw. (Permission: `btellraw:send`)  
+`/btellraw modify` - Modify a tellraw content. (Permission: `btellraw:modify`)  
+`/btellraw add` - Add a tellraw. (Permission: `btellraw:add`)  
 
 ## Adding a tellraw
 `/btellraw add <filename> <Normal ID> <Raw JSON Text/String>`  
@@ -14,8 +17,8 @@
 `/btellraw modify <Full ID> <Raw JSON Text/String>`  
 
 ## Sending a tellraw
-Send tellraw to players targeted with entity selector: `/btellraw send entity @a <Raw JSON Text/Full ID/String> <Placeholders>`  
-Send tellraw to player between 2 positions: `/btellraw send pos x1 y1 z1 x2 y2 z2 <Raw JSON Text/Full ID/String> <Placeholders>`  
+Send tellraw to players targeted with entity selector: `/btellraw send entity @a <Raw JSON Text/Full ID/String> <Placeholders> (scheduleTick)`  
+Send tellraw to player between 2 positions: `/btellraw send pos x1 y1 z1 x2 y2 z2 <Raw JSON Text/Full ID/String> <Placeholders> (scheduleTick)`  
 *Note: Using non-ASCII character or Spaces in ID requires you to put a quote around it "like this"*
 
 ## String formatting
@@ -34,3 +37,6 @@ The syntax for the **Placeholders** argument is `"placeholder1,placeholder2,plac
 
 **4. String formatting**  
 `/btellraw send entity @a "Server restarting in %s due to %s" "1 min,maintenance"` -> *Server restarting in 1 min due to maintenance*
+
+**5. String formatting, with 3s delay**
+`/btellraw send entity @a "Server restarting in %s due to %s" "1 min,maintenance" 60` -> *Server restarting in 1 min due to maintenance* (60 tick/3s delay)
